@@ -1,0 +1,6 @@
+{
+     "appId": "cloud.xzyyopedia.app",
+     "appName": "Xzyyo Pedia",
+     "webDir": "www",
+     "server": { "url": "https://tester.xzyyopedia.cloud", "cleartext": false }
+   }
