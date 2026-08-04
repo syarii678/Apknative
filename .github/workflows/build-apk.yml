@@ -5,7 +5,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest        # ini x86_64
+    runs-on: ubuntu-latest          # x86_64
     steps:
       - uses: actions/checkout@v4
 
@@ -19,6 +19,8 @@ jobs:
           node-version: '22'
 
       - run: npm ci
+
+      - run: mkdir -p android/app/src/main/assets   # <-- kunci perbaikannya
       - run: npx cap sync android
 
       - name: Build APK
