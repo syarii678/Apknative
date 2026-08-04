@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: '21'        # ✅ Capacitor 7 butuh Java 21
 
       - uses: actions/setup-node@v4
         with:
@@ -20,7 +20,7 @@ jobs:
 
       - run: npm ci
 
-      - run: mkdir -p android/app/src/main/assets   # <-- kunci perbaikannya
+      - run: mkdir -p android/app/src/main/assets   # Git tidak simpan folder kosong
       - run: npx cap sync android
 
       - name: Build APK
